@@ -28,11 +28,6 @@ dependencies {
 	implementation("com.github.bed-dev:stomboard:<tag>")
 }
 ```
-
-Replace:
-- `bed-dev` with the repository owner
-- `<tag>` with a release tag (for example `v0.1.0`)
-
 ## Quick Start
 
 ```kotlin
