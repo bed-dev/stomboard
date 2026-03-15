@@ -1,4 +1,4 @@
-package codes.bed.stomboard.internal
+package codes.bed.minestom.sidebars.internal
 
 import net.kyori.adventure.text.Component
 import net.kyori.adventure.text.format.NamedTextColor

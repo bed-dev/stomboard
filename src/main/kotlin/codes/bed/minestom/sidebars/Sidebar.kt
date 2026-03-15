@@ -1,6 +1,6 @@
-package codes.bed.stomboard
+package codes.bed.minestom.sidebars
 
-import codes.bed.stomboard.internal.PacketSidebar
+import codes.bed.minestom.sidebars.internal.PacketSidebar
 import net.kyori.adventure.text.Component
 import net.minestom.server.entity.Player
 import net.minestom.server.scoreboard.Sidebar as MinestomSidebar

@@ -1,4 +1,4 @@
-package codes.bed.stomboard
+package codes.bed.minestom.sidebars
 
 import net.minestom.server.entity.Player
 import java.util.UUID

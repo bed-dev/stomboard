@@ -31,8 +31,8 @@ dependencies {
 ## Quick Start
 
 ```kotlin
-import codes.bed.stomboard.Sidebar
-import codes.bed.stomboard.SidebarManager
+import codes.bed.minestom.sidebars.Sidebar
+import codes.bed.minestom.sidebars.SidebarManager
 
 val manager = SidebarManager.global
 

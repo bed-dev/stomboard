@@ -29,7 +29,7 @@ dependencies {
 ### Kotlin
 
 ```kotlin
-import codes.bed.stomboard.Sidebar
+import codes.bed.minestom.sidebars.Sidebar
 
 val lobbySidebar = Sidebar(
     initialTitle = "Lobby",
@@ -45,7 +45,7 @@ val lobbySidebar = Sidebar(
 ### Java
 
 ```java
-import codes.bed.stomboard.Sidebar;
+import codes.bed.minestom.sidebars.Sidebar;
 import java.util.List;
 
 Sidebar lobbySidebar = new Sidebar(
@@ -64,7 +64,7 @@ Sidebar lobbySidebar = new Sidebar(
 ### Kotlin
 
 ```kotlin
-import codes.bed.stomboard.SidebarManager
+import codes.bed.minestom.sidebars.SidebarManager
 import net.minestom.server.entity.Player
 
 val manager = SidebarManager.global
@@ -85,7 +85,7 @@ fun show(player: Player, online: Int) {
 ### Java
 
 ```java
-import codes.bed.stomboard.SidebarManager;
+import codes.bed.minestom.sidebars.SidebarManager;
 import net.minestom.server.entity.Player;
 import java.util.Map;
 
