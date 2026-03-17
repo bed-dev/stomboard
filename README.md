@@ -92,12 +92,12 @@ manager.animateReplacers(player, 1000) {
 
 ## Docs
 
-See additional documentation in `docs/`:
-- `docs/README.md` (docs entry page)
-- `docs/getting-started.md`
-- `docs/sidebar-basics.md`
-- `docs/animations.md`
-- `docs/lifecycle.md`
+Central docs are published at **https://stom.bed.codes**.
+
+- StomBoards docs: https://stom.bed.codes/stomboards/
+- Getting started: https://stom.bed.codes/stomboards/getting-started
+- Sidebar basics: https://stom.bed.codes/stomboards/sidebar-basics
+- Animations: https://stom.bed.codes/stomboards/animations
+- Lifecycle: https://stom.bed.codes/stomboards/lifecycle
 
 Each page includes Kotlin and Java examples.
-
