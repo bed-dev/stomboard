@@ -143,7 +143,7 @@ internal class PacketSidebar(private var title: Component) : Scoreboard {
         }
 
         private fun scorePacket(objectiveName: String): UpdateScorePacket {
-            return UpdateScorePacket(entityName, objectiveName, line, team.prefix, numberFormat)
+            return UpdateScorePacket(entityName, objectiveName, line, Component.empty(), numberFormat)
         }
     }
 
